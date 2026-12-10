@@ -32,38 +32,38 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-09 by Australian Border Force — 28 rates. Updated 2026-12-09.</summary>
+<summary>Table as text: published 2026-12-10 by Australian Border Force — 28 rates. Updated 2026-12-10.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | BRL | reference | 3.7313 |
-| AUD | CAD | reference | 0.9355 |
-| AUD | CHF | reference | 0.5596 |
-| AUD | CNY | reference | 4.3754 |
-| AUD | DKK | reference | 4.5123 |
-| AUD | EUR | reference | 0.6038 |
-| AUD | FJD | reference | 1.5068 |
-| AUD | GBP | reference | 0.5051 |
-| AUD | HKD | reference | 5.143 |
-| AUD | IDR | reference | 12070 |
-| AUD | ILS | reference | 2.1693 |
-| AUD | INR | reference | 60.83 |
-| AUD | JPY | reference | 105.28 |
-| AUD | KRW | reference | 862.23 |
-| AUD | LKR | reference | 218.58 |
-| AUD | MYR | reference | 2.7321 |
-| AUD | NOK | reference | 6.4979 |
-| AUD | NZD | reference | 1.2145 |
-| AUD | PGK | reference | 2.8946 |
-| AUD | PHP | reference | 42.11 |
-| AUD | PKR | reference | 181.29 |
-| AUD | SBD | reference | 5.3374 |
-| AUD | SEK | reference | 6.7763 |
-| AUD | SGD | reference | 0.8487 |
-| AUD | THB | reference | 22.26 |
-| AUD | TWD | reference | 21.62 |
-| AUD | USD | reference | 0.6565 |
-| AUD | ZAR | reference | 11.4122 |
+| AUD | BRL | reference | 3.7623 |
+| AUD | CAD | reference | 0.9374 |
+| AUD | CHF | reference | 0.563 |
+| AUD | CNY | reference | 4.3896 |
+| AUD | DKK | reference | 4.5262 |
+| AUD | EUR | reference | 0.6057 |
+| AUD | FJD | reference | 1.509 |
+| AUD | GBP | reference | 0.5054 |
+| AUD | HKD | reference | 5.1542 |
+| AUD | IDR | reference | 12096 |
+| AUD | ILS | reference | 2.147 |
+| AUD | INR | reference | 60.88 |
+| AUD | JPY | reference | 105.87 |
+| AUD | KRW | reference | 867.49 |
+| AUD | LKR | reference | 219.21 |
+| AUD | MYR | reference | 2.7274 |
+| AUD | NOK | reference | 6.4908 |
+| AUD | NZD | reference | 1.2131 |
+| AUD | PGK | reference | 2.903 |
+| AUD | PHP | reference | 42.21 |
+| AUD | PKR | reference | 181.86 |
+| AUD | SBD | reference | 5.3512 |
+| AUD | SEK | reference | 6.8092 |
+| AUD | SGD | reference | 0.851 |
+| AUD | THB | reference | 22.27 |
+| AUD | TWD | reference | 21.69 |
+| AUD | USD | reference | 0.6582 |
+| AUD | ZAR | reference | 11.4543 |
 
 </details>
 
